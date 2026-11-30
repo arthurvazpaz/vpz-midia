@@ -1,5 +1,8 @@
-"""Reel 04/12: 'POV: o corretor lendo Além disso pela 5ª vez' (humor) + conectivos por função."""
+"""Estilo FUNK (pop/glitch, 130 BPM). Reel 04/12: 'POV: o corretor lendo Além disso pela 5ª vez' (humor) + conectivos por função."""
 import sys
+import reel_v2 as R
+from reel_estilos import usar
+usar("funk")
 from reel_v2 import *
 
 C = []
