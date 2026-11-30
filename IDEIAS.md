@@ -5,7 +5,9 @@ anotar o desempenho e repor o banco com pelo menos 10 ideias novas (nunca repeti
 
 Fonte dos fatos: vpzredacoes.com.br e o ebook "Do 560 ao 940". Nunca inventar nota, dado ou promessa.
 
-## Regras visuais (pedidos do Arthur)
+## Regras (pedidos do Arthur)
+
+- Não repetir tema/repertório na mesma semana (ex.: Reel e carrossel sobre o mesmo repertório). Checar a semana inteira antes de fechar.
 
 - SÓ a paleta da marca: azul-marinho #080F26, azul elétrico #176BFF, branco (tons derivados deles ok). Nada de vermelho, bege ou outras cores.
 - Variar o estilo dos Reels a cada semana (visual + batida). Estilos prontos em `roteiros/reel_estilos.py`:
@@ -39,8 +41,8 @@ Fonte dos fatos: vpzredacoes.com.br e o ebook "Do 560 ao 940". Nunca inventar no
 
 - [x] 6 coisas que mudaram do 560 pro 940 (usado 30/11)
 - [x] Proposta de intervenção completa (usado 02/12)
-- [x] "Adivinha a nota" com trechos reais (usado 04/12)
-- [ ] Checklist antes de passar a limpo (existe página no site)
+- [x] Checklist antes de passar a limpo (usado 04/12; 9 itens da p. 25–26 do ebook)
+- [ ] "Adivinha a nota" com trechos reais (PRONTO no Canva: DAHcWyZ8-XE). ATENÇÃO: o Reel de 02/12 já revelou que o "Nunca julgue um livro pela capa" é o de 560. Só reusar se trocar os trechos ou o enfoque
 - [ ] Repertório: fonte + exemplo de uso + erro mais comum (página Repertórios do site)
 - [ ] Conectivos por função (adição, oposição, causa, conclusão), sem repetir no mesmo parágrafo
 - [ ] Uma redação real comentada trecho por trecho (Parte 2 do ebook)
@@ -75,7 +77,7 @@ Fonte dos fatos: vpzredacoes.com.br e o ebook "Do 560 ao 940". Nunca inventar no
 | 30/11 19h | Reel (código, estilo padrão) | Tirei 940 no ENEM citando um filme da Pixar | agendado |
 | 02/12 12h | Carrossel (Canva) | Sua proposta está incompleta (5 elementos + PUC) | agendado |
 | 02/12 19h | Reel (código, estilo caderno) | Esse repertório me custou pontos | agendado |
-| 04/12 12h | Carrossel (Canva) | Adivinha a nota (trechos reais 560 × 940) | agendado |
+| 04/12 12h | Carrossel (Canva) | Antes de passar a limpo: checklist de 9 perguntas | agendado (substituiu o "Adivinha a nota", que repetiria o tema do Reel de quarta) |
 | 04/12 19h | Reel (código, estilo funk) | POV: você é o corretor e chega o 5º "Além disso" | agendado; Arthur gostou do estilo |
 
 Aprendizado da semana: conteúdo com a história real do Arthur (560 → 940) rende 3 a 5 vezes mais que posts institucionais.
