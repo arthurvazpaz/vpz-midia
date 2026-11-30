@@ -137,7 +137,7 @@ def draw_clip(fr, c, t):
         q = ease_out(p / c.get("dur", 0.22))
         x0, x1 = c["x0"], c["x1"]
         d = ImageDraw.Draw(fr)
-        col = c.get("color", RED) + (int(255 * a_ex),)
+        col = c.get("color", BLUE) + (int(255 * a_ex),)
         d.line([(x0, cy + 6), (x0 + (x1 - x0) * q, cy - 6)], fill=col, width=c.get("w", 14))
     elif k == "box":
         q = ease_out(p / c.get("dur", 0.2))

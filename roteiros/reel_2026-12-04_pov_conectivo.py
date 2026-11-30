@@ -20,11 +20,11 @@ lines = ["Além disso, a sociedade...", "Além disso, o governo...", "Além diss
          "Além disso, a mídia...", "Além disso, além disso..."]
 for i, ln in enumerate(lines):
     t = s + b(2 * i)
-    C.append(dict(kind="slam", text=ln, font=INTER_B, size=68, color=WHITE if i < 4 else RED,
+    C.append(dict(kind="slam", text=ln, font=INTER_B, size=68, color=WHITE if i < 4 else BLUE,
                   t0=t, t1=e, y=560 + i * 130, impact=0.5 + 0.35 * i))
-    C.append(dict(kind="slam", text=f"{i + 1}x", size=120, color=RED, x=W - 130, t0=t + 0.05, t1=t + b(2) - 0.12 if i < 4 else e,
+    C.append(dict(kind="slam", text=f"{i + 1}x", size=120, color=BLUE, x=W - 130, t0=t + 0.05, t1=t + b(2) - 0.12 if i < 4 else e,
                   y=1230, impact=0.0))
-C += [dict(kind="slam", text="CHEGA.", size=260, color=RED, t0=b(14), t1=e, y=1440, impact=2.2, rot=-4)]
+C += [dict(kind="slam", text="CHEGA.", size=260, color=WHITE, t0=b(14), t1=e, y=1440, impact=2.2, rot=-4)]
 # A DICA b16 - b20
 s = b(16); e = b(20) - 0.12
 C += [

@@ -8,7 +8,7 @@ Uso no roteiro, ANTES de montar os clips:
 
 Estilos:
 - "padrao":  grade azul, flash branco, batida eletronica 128 BPM (motor original)
-- "caderno": folha pautada clara, tinta azul-marinho e caneta vermelha, troca de pagina, lo-fi boom bap 86 BPM
+- "caderno": caderno noturno (pauta sobre azul-marinho, margem azul eletrico, tinta branca), troca de pagina, lo-fi boom bap 86 BPM
 - "funk":    pop/glitch com faixas diagonais e strobe azul, corte com glitch RGB, batida estilo funk 130 BPM
 Toda batida e gerada por codigo aqui (original, sem musica de terceiros).
 """
@@ -17,9 +17,9 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageChops
 import reel_v2 as R
 
-PAPER = (246, 243, 234)
-LINE = (178, 200, 235)
-MARGIN = (235, 120, 120)
+PAPER = (8, 15, 38)      # azul-marinho da marca (#080F26)
+LINE = (24, 44, 100)     # pauta: marinho mais claro
+MARGIN = (23, 107, 255)  # margem: azul eletrico da marca (#176BFF)
 
 # ---------------------------------------------------------------- CADERNO
 _paper_cache = {}
@@ -27,7 +27,7 @@ def _paper_base():
     if "p" not in _paper_cache:
         rng = np.random.default_rng(3)
         base = np.ones((R.H, R.W, 3)) * np.array(PAPER)
-        noise = rng.normal(0, 5, (R.H // 4, R.W // 4, 1))
+        noise = rng.normal(0, 2.5, (R.H // 4, R.W // 4, 1))
         noise = np.kron(noise, np.ones((4, 4, 1)))
         base = np.clip(base + noise, 0, 255).astype(np.uint8)
         im = Image.fromarray(base, "RGB").convert("RGBA")
@@ -36,13 +36,13 @@ def _paper_base():
             d.line([(0, y), (R.W, y)], fill=LINE + (255,), width=3)
         d.line([(130, 0), (130, R.H)], fill=MARGIN + (255,), width=4)
         for y in (420, 960, 1500):  # furos do fichario
-            d.ellipse([40, y - 26, 92, y + 26], fill=(225, 220, 208, 255))
+            d.ellipse([40, y - 26, 92, y + 26], fill=(3, 7, 20, 255), outline=(24, 44, 100, 255), width=3)
         _paper_cache["p"] = im
     return _paper_cache["p"]
 
 def bg_caderno(t, cuts):
     fr = _paper_base().copy()
-    tag = R.text_img("VPZ REDAÇÕES", R.ANTON, 44, R.NAVY)
+    tag = R.text_img("VPZ REDAÇÕES", R.ANTON, 44, R.WHITE)
     fr.alpha_composite(tag, ((R.W - tag.size[0]) // 2, 120))
     # marcador de batida: bolinha de caneta azul que pulsa
     ph = (t % R.BEAT) / R.BEAT
@@ -76,7 +76,7 @@ def trans_pagina(fr, t, cuts):
         if 0 <= dt < 0.22:
             q = R.ease_out(dt / 0.22)
             off = int(R.W * (1 - q))
-            out = Image.new("RGBA", (R.W, R.H), R.NAVY + (255,))
+            out = Image.new("RGBA", (R.W, R.H), R.BLUE + (255,))
             out.alpha_composite(fr, (off, 0))
             d = ImageDraw.Draw(out)
             for i in range(40):
