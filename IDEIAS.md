@@ -18,6 +18,12 @@ Fonte dos fatos: vpzredacoes.com.br e o ebook "Do 560 ao 940". Nunca inventar no
 - Personagens: SÓ paleta da marca (o ep.1 do Tribunal ainda tinha promotor vermelho/livro roxo; a partir do ep.2 tudo azul/branco/marinho). Motor: `tiktok/tribunal_ep2.py` e `tiktok/criminosos_ep1.py` (áudios em $AUDIO_DIR).
 - Canva às vezes gera slides fora de ordem e com erro de digitação: sempre revisar texto e ordem antes de exportar.
 
+- Alcance (decisão do Arthur, 06/12): posts pelo Buffer alcançam bem menos que os feitos pelo app (60–400 contas alcançadas contra 400–1.900). A partir de 07/12:
+  - Reels do IG: o Arthur posta pelo app como "Reel de teste" (aparece primeiro para quem não segue); o Claude deixa vídeo + legenda prontos no dia, sem agendar no Buffer.
+  - Carrosséis do IG e vídeos do TikTok continuam pelo Buffer.
+  - Conta pessoal (@artvazp): só 1 Story por semana, com o conteúdo mais criativo (sem colaboração no grid). O Claude indica qual é o da semana.
+  - Comparar na semana seguinte: Reels pelo app × Buffer.
+
 ## Ideias de Reels (gancho forte no 1º segundo)
 
 - [x] "Tirei 940 no ENEM citando um filme da Pixar" (usado 30/11)
