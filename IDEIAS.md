@@ -108,7 +108,7 @@ Fonte dos fatos: vpzredacoes.com.br e o ebook "Do 560 ao 940". Nunca inventar no
 
 Aprendizado 29/11–05/12: personagens e humor (Tribunal, grupo de WhatsApp) seguram muito mais (11 s de retenção vs 2 s dos Reels de texto). No TikTok, Reel de texto puro vai mal: priorizar episódios com voz. Por isso a semana 07–11/12 tem 2 episódios.
 
-### Semana 07–11/12 (planejada, aguardando o "sim" do Arthur)
+### Semana 07–11/12 (aprovada 06/12: carrosséis + TikTok de seg/ter/sex agendados no Buffer; Reels do IG o Arthur posta pelo app; episódios aguardando áudios)
 | Data | Rede | Formato | Gancho |
 |---|---|---|---|
 | 07/12 12h | IG | Carrossel (Canva DAHc9ZgTkgI) | A introdução que o corretor quer ler |
