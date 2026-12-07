@@ -3,6 +3,8 @@
 Arquivo de trabalho do Claude. Toda semana: tirar ideias daqui, marcar o que foi usado no histórico,
 anotar o desempenho e repor o banco com pelo menos 10 ideias novas (nunca repetir gancho).
 
+Temas OFICIAIS (Inep): ENEM 2024 = "Desafios para a valorização da herança africana no Brasil" (redação de 560); ENEM 2025 = "Perspectivas acerca do envelhecimento na sociedade brasileira" (redação de 940). Sempre escrever o tema oficial quando citar o tema; nunca "imigrantes africanos" nem só "idosos".
+
 Fonte dos fatos: vpzredacoes.com.br e o ebook "Do 560 ao 940". Nunca inventar nota, dado ou promessa.
 
 ## Regras (pedidos do Arthur)
