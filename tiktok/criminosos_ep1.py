@@ -437,7 +437,7 @@ def render():
     if p.wait() == 0: os.replace(tmp, f"{OUT}/2026-12-09-criminosos-ep1-enchedor-de-linguica.mp4")
 
 if __name__ == "__main__":
-    if sys.argv[1] == "check":
+    if sys.argv[1:] and sys.argv[1] == "check":
         for tt in [float(x) for x in sys.argv[2:]]:
             # avança a câmera até o instante
             for i in range(int(tt * FPS)): camera(i / FPS); apply_cam(BG, i / FPS) if False else None
