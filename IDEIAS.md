@@ -40,21 +40,34 @@ Fonte dos fatos: vpzredacoes.com.br e o ebook "Do 560 ao 940". Nunca inventar no
 - [x] "Repetir a ideia com outras palavras NÃO é aprofundar" (Criminosos ep.1, 09/12)
 - [ ] NOVA: "Uma redação ruim não significa que você não consegue melhorar" (frase do ebook, tom emocional, fundo com 560 → 940)
 - [ ] NOVA: "Corrigi minha própria redação de 560 hoje": Arthur de 2026 comentando o Arthur de 2024 (formato reação/dueto com texto)
-- [ ] NOVA: "Pare de escrever sobre o assunto. Escreva sobre o RECORTE": tema amplo × recorte (exemplo com o tema dos idosos)
+- [x] "Pare de escrever sobre o assunto. Escreva sobre o RECORTE" (carrossel 16/12): tema amplo × recorte (exemplo com o tema dos idosos)
 - [ ] NOVA: "Sorteei um tema e tenho 60 segundos": usar o sorteador + cronômetro do site, montar tese ao vivo
 - [ ] NOVA: "Checklist de 10 segundos antes de passar a limpo" (Coesão? Redundância? — página 26 do ebook)
 - [ ] NOVA: "Música na redação PODE?": "7 Years" como exemplo de como ligar ao tema (série "repertório inesperado")
 - [ ] NOVA: "ENEM x PUC-Rio: 3 diferenças na redação" (série numerada, foco PUC)
-- [ ] NOVA: "Conectivo certo, função errada": "No entanto" usado como adição (humor + correção)
+- [x] "Conectivo certo, função errada" (TikTok "Acha o erro" 15/12): "No entanto" usado como adição (humor + correção)
 
 - [ ] NOVA: Os Criminosos da Redação ep.2: "O Tese Fantasma" (tese que só aparece na conclusão)
 - [ ] NOVA: Os Criminosos ep.3: "O Copia-e-Cola do Tema" (introdução que só repete a frase-tema)
 - [ ] NOVA: O Tribunal ep.3: "Réu: o 'Desde os primórdios'" (reincidente: já apareceu 2x no feed)
-- [ ] NOVA: "Se a Redação Fosse uma Pessoa": a redação reclamando do aluno que só treina em dezembro (série nova)
-- [ ] NOVA: "O Corretor Está Perdendo a Paciência" ep.1: corretor lendo 3 conclusões que começam com "Portanto, conclui-se que"
+- [x] "Se a Redação Fosse uma Pessoa" ep.1 (feito 14/12 com tema planejamento/rascunho; a ideia "só treina em dezembro" segue livre)
+- [x] "O Corretor Está Perdendo a Paciência" ep.1 (14/12): corretor lendo 3 conclusões que começam com "Portanto, conclui-se que"
 - [ ] NOVA: Trend "0 a 100% carregando": barra de progresso 560 → 940 com o que destravou cada etapa
-- [ ] NOVA: "Se as 5 competências tivessem um grupo de WhatsApp" parte 2 (o original foi o melhor post da semana 29/11–05/12)
+- [x] "Se as 5 competências tivessem um grupo" parte 2 (carrossel 18/12) (o original foi o melhor post da semana 29/11–05/12)
 - [ ] NOVA: "Plano de férias de quem quer 900+": 1 redação por semana, 1 repertório novo por semana (carrossel calendário jan–fev)
+
+
+### Ideias novas (13/12)
+- [ ] NOVA: Trend "In this town everybody goes out partying except me" → "Nessa cidade todo mundo tá de férias, menos quem quer 900+" (narrado, sem dança, trilha própria)
+- [ ] NOVA: Trend "Nostalgic POV" → "POV: você relendo sua redação de 560 um ano depois" (história real, piano próprio)
+- [ ] NOVA: Vídeo do Arthur falando pra câmera (o documentário pessoal foi o maior alcance da conta: 2.209 views, 76 comentários, 22 s de retenção) — série "Bastidores do 940"
+- [ ] NOVA: O Corretor Está Perdendo a Paciência ep.2: o 5º "Desde os primórdios" do dia (usar barra de paciência de novo)
+- [ ] NOVA: Se a Redação Fosse uma Pessoa ep.2: a redação com ciúme do rascunho ("ele passa mais tempo com você")
+- [ ] NOVA: Os Criminosos da Redação ep.2: O Tese Fantasma (manter na fila)
+- [ ] NOVA: "Acha o erro" rodada 3 (série-quiz: concordância, crase, vírgula antes do "e") — chamar nos comentários
+- [ ] NOVA: Carrossel "Responde nos comentários: sua nota de 2025" → Reel respondendo comentários com dica personalizada
+- [ ] NOVA: "Lunch in my city" adaptado: "Pesquisei 'introdução nota 1000' e avaliei o 1º resultado" (cuidado: só comentar estrutura, sem expor autor)
+- [ ] NOVA: Carrossel "Do 560 ao 940 em 5 prints" (trechos reais do ebook, antes × depois do mesmo tipo de frase)
 
 ## Ideias de carrosséis (salvamento e compartilhamento)
 
@@ -65,7 +78,7 @@ Fonte dos fatos: vpzredacoes.com.br e o ebook "Do 560 ao 940". Nunca inventar no
 - [ ] Repertório: fonte + exemplo de uso + erro mais comum (página Repertórios do site)
 - [ ] Conectivos por função (adição, oposição, causa, conclusão), sem repetir no mesmo parágrafo
 - [ ] Uma redação real comentada trecho por trecho (Parte 2 do ebook)
-- [ ] 6 erros pequenos que derrubam a nota: conectivo repetido, palavra repetida, redundância, período enorme, repertório solto, repetir ideia
+- [x] (carrossel 14/12, versão só com erros de linguagem) 6 erros pequenos que derrubam a nota: conectivo repetido, palavra repetida, redundância, período enorme, repertório solto, repetir ideia
 - [ ] Ferramentas grátis do site: sorteador de tema com cronômetro, flashcards, montador de proposta
 - [x] "Como ligar um filme ao seu argumento em 3 passos" (carrossel 11/12)
 - [ ] NOVA: "Se eu voltasse para a época dos 560..." (7 lições do ebook, p. 24–25)
@@ -123,3 +136,32 @@ Aprendizado 29/11–05/12: personagens e humor (Tribunal, grupo de WhatsApp) seg
 | 11/12 19h | IG + TikTok | Reel estilo caderno | Se eu voltasse pros 560, faria isso |
 
 Aprendizado da semana: conteúdo com a história real do Arthur (560 → 940) rende 3 a 5 vezes mais que posts institucionais.
+
+### Desempenho semana 07–12/12 (Buffer, 13/12)
+| Data | Rede | Post | Números |
+|---|---|---|---|
+| 05/12 | TikTok | Ditado me custou pontos (Reel) | 749 views, 20 curtidas, retenção 2,1 s |
+| 05/12 | TikTok | POV Além disso | 153 views, 2,1 s |
+| 07/12 | IG | Carrossel introdução | 241 views, 11 curtidas, 2 compart., alcance 77 |
+| 07/12 | TikTok | Limpa a lente | 200 views, 2,5 s |
+| 08/12 | TikTok | "Ano que vem eu começo" | 256 views, 12 curtidas, 2,1 s |
+| 08/12 (app) | IG | DOCUMENTÁRIO pessoal do Arthur (caminho até a PUC) | 2.209 views, 111 curtidas, 76 coment., 18 compart., 22,5 s de retenção, alcance 1.003: MAIOR da conta |
+| 09/12 | IG | Carrossel "Adivinha a competência" | 283 views, 14 curtidas, 1 coment., alcance 86 |
+| 09/12 (app) | IG | Carrossel pessoal "Para minha Liloca" | 2.064 views, 97 curtidas, 9 coment., alcance 746 |
+| 11/12 | IG | Carrossel filme na redação | 279 views, 9 curtidas, 1 salvamento |
+| 11/12 | TikTok | Se eu voltasse pros 560 | 143 views, 3,1 s |
+Os episódios Criminosos ep.1 e Tribunal ep.2 não aparecem no Buffer (não foram agendados por lá).
+
+Aprendizado: história pessoal real do Arthur, postada pelo app, alcança 10× mais que conteúdo didático. Reels de texto no TikTok continuam em 2–3 s de retenção. Carrosséis didáticos estáveis (~250–280 views). Esta semana: mais episódios com voz, um quiz interativo e um Reel de história real ("Eu já fui um 560").
+
+### Semana 14–18/12 (proposta, aguardando o "sim" do Arthur)
+| Data | Rede | Formato | Gancho |
+|---|---|---|---|
+| 14/12 12h | IG | Carrossel (Canva DAHdnXRpUbo) | 6 erros pequenos que derrubam sua nota |
+| 14/12 19h | IG (app) + TikTok | Episódio animado (voz) | O Corretor Está Perdendo a Paciência ep.1: "Portanto, conclui-se que" pela 3ª vez |
+| 15/12 19h | TikTok | Quiz estilo funk | Acha o erro (conectivo certo, função errada) |
+| 16/12 12h | IG | Carrossel (Canva DAHdnSB6NyE) | Pare de escrever sobre o assunto. Escreva sobre o recorte |
+| 16/12 19h | IG (app) + TikTok | Episódio animado (voz) | Se a Redação Fosse uma Pessoa ep.1: "Você vai me escrever no escuro de novo?" |
+| 17/12 19h | TikTok | Trend "montando a cesta" (padrão) | Montando o kit de quem quer 900+ no ENEM 2027 |
+| 18/12 12h | IG | Carrossel (Canva DAHdnanghK8) | Se as 5 competências tivessem um grupo: parte 2 |
+| 18/12 19h | IG (app) + TikTok | Reel estilo lente | Eu já fui um 560 |
