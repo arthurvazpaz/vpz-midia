@@ -1,0 +1,17 @@
+{
+ "corretor_ep1": {"flow": "https://elevenlabs.io/app/flows/B0QTYT5FjBQUkDJeM4TR", "falas": [
+  ["corretor","cor1_1.mp3",7.01,"Redação número trezentos e doze. Vamos lá, conclusão... \"Portanto, conclui-se que...\" Tá bom. Próxima."],
+  ["corretor","cor1_2.mp3",6.08,"Trezentos e treze. Conclusão... \"Portanto, conclui-se que...\" Hum. Próxima."],
+  ["corretor","cor1_3.mp3",6.78,"Trezentos e catorze. \"Portanto... conclui-se... que...\" Gente! Vocês combinaram, é isso?"],
+  ["redacao","cor1_4.mp3",2.83,"Ué, professor... mas não é assim que termina?"],
+  ["corretor","cor1_5.mp3",9.06,"Termina retomando a sua tese e com uma proposta completa! Quem faz, o que faz, como faz, pra quê, e um detalhe. Não com a mesma frase de todo mundo."],
+  ["narr","cor1_6.mp3",6.32,"Fórmula pronta não deixa sua conclusão melhor. Retome sua tese e feche com uma proposta completa."]]},
+ "pessoa_ep1": {"flow": "https://elevenlabs.io/app/flows/2QVVf5tA5OhwJVhZC6lP", "falas": [
+  ["aluno","pes1_1.mp3",3.16,"Bora, saiu o tema. Vou começar a escrever."],
+  ["redacao","pes1_2.mp3",8.41,"Ei, ei, ei! Sem rascunho? Sem saber a tese? Você vai me escrever no escuro de novo?"],
+  ["aluno","pes1_3.mp3",2.23,"Relaxa, eu vou pensando enquanto escrevo."],
+  ["redacao","pes1_4.mp3",7.48,"Foi isso que você falou da última vez. Eu terminei com três argumentos começados e nenhum terminado."],
+  ["aluno","pes1_5.mp3",2.14,"Tá, tá. E o que eu faço então?"],
+  ["redacao","pes1_6.mp3",9.15,"Cinco minutinhos. Tese em uma frase, dois argumentos, um repertório pra cada. Aí sim você me escreve."],
+  ["narr","pes1_7.mp3",5.02,"Planejar leva poucos minutos e evita aquela redação que muda de rumo no meio do caminho."]]}
+}
