@@ -7,6 +7,9 @@ Temas OFICIAIS (Inep): ENEM 2024 = "Desafios para a valorização da herança af
 
 Fonte dos fatos: vpzredacoes.com.br e o ebook "Do 560 ao 940". Nunca inventar nota, dado ou promessa.
 
+## Regra de conteúdo (Arthur, 15/12)
+- Conclusão: no último parágrafo, junto da proposta de intervenção, retomar a tese E o repertório usado no texto. Nunca ensinar a conclusão só como "retoma a tese + proposta".
+
 ## Regras (pedidos do Arthur)
 
 - Não repetir tema/repertório na mesma semana (ex.: Reel e carrossel sobre o mesmo repertório). Checar a semana inteira antes de fechar.
