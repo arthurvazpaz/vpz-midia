@@ -279,7 +279,7 @@ PARES = [
     ("C1", "C4", "Meu amigo secreto repete a mesma palavra o ano inteiro. Além disso, além disso, além disso…",
      "UMA LISTA DE CONECTIVOS POR FUNÇÃO", "Escolha o conectivo pela função: adição, oposição, causa ou conclusão. E não repita o mesmo no parágrafo."),
     ("C4", "C2", "Minha amiga secreta fala de tudo… menos do tema.",
-     "UMA LUPA PRA ACHAR O RECORTE", "Circule as palavras-chave da frase-tema e use todas na sua tese."),
+     "UM GPS PRA NÃO SAIR DO TEMA", "No fim de cada parágrafo, volte à frase-tema: este trecho responde ao que ela pede?"),
     ("C2", "C3", "Meu amigo secreto afirma um monte de coisa e não explica nada.",
      "UM ESTOQUE INFINITO DE “POR QUÊ?”", "Depois de cada afirmação, responda: por que isso acontece? E o que isso provoca?"),
     ("C3", "C5", "Minha amiga secreta sempre termina com “o governo deve fazer algo”.",
