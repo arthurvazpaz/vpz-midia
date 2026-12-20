@@ -24,7 +24,7 @@ Fonte dos fatos: vpzredacoes.com.br e o ebook "Do 560 ao 940". Nunca inventar no
 - Canva às vezes gera slides fora de ordem e com erro de digitação: sempre revisar texto e ordem antes de exportar.
 
 - Alcance (decisão do Arthur, 06/12): posts pelo Buffer alcançam bem menos que os feitos pelo app (60–400 contas alcançadas contra 400–1.900). A partir de 07/12:
-  - Reels do IG: o Arthur posta pelo app como "Reel de teste" (aparece primeiro para quem não segue); o Claude deixa vídeo + legenda prontos no dia, sem agendar no Buffer.
+  - (SUBSTITUÍDO em 15/12: agora TUDO é agendado pelo Metricool, inclusive Reels do IG; comparar alcance Metricool × app/Buffer.) Antes: Reels do IG o Arthur postava pelo app como "Reel de teste" (aparece primeiro para quem não segue); o Claude deixa vídeo + legenda prontos no dia, sem agendar no Buffer.
   - Carrosséis do IG e vídeos do TikTok continuam pelo Buffer.
   - Conta pessoal (@artvazp): só 1 Story por semana, com o conteúdo mais criativo (sem colaboração no grid). O Claude indica qual é o da semana.
   - Comparar na semana seguinte: Reels pelo app × Buffer.
@@ -44,7 +44,7 @@ Fonte dos fatos: vpzredacoes.com.br e o ebook "Do 560 ao 940". Nunca inventar no
 - [ ] NOVA: "Uma redação ruim não significa que você não consegue melhorar" (frase do ebook, tom emocional, fundo com 560 → 940)
 - [ ] NOVA: "Corrigi minha própria redação de 560 hoje": Arthur de 2026 comentando o Arthur de 2024 (formato reação/dueto com texto)
 - [x] "Pare de escrever sobre o assunto. Escreva sobre o RECORTE" (carrossel 16/12): tema amplo × recorte (exemplo com o tema dos idosos)
-- [ ] NOVA: "Sorteei um tema e tenho 60 segundos": usar o sorteador + cronômetro do site, montar tese ao vivo
+- [x] "Sorteei um tema e tenho 60 segundos" → virou "Você tem 30 segundos pra montar uma tese" (Reel 23/12, estilo cronometro)
 - [ ] NOVA: "Checklist de 10 segundos antes de passar a limpo" (Coesão? Redundância? — página 26 do ebook)
 - [ ] NOVA: "Música na redação PODE?": "7 Years" como exemplo de como ligar ao tema (série "repertório inesperado")
 - [ ] NOVA: "ENEM x PUC-Rio: 3 diferenças na redação" (série numerada, foco PUC)
@@ -57,7 +57,7 @@ Fonte dos fatos: vpzredacoes.com.br e o ebook "Do 560 ao 940". Nunca inventar no
 - [x] "O Corretor Está Perdendo a Paciência" ep.1 (14/12): corretor lendo 3 conclusões que começam com "Portanto, conclui-se que"
 - [ ] NOVA: Trend "0 a 100% carregando": barra de progresso 560 → 940 com o que destravou cada etapa
 - [x] "Se as 5 competências tivessem um grupo" parte 2 (carrossel 18/12) (o original foi o melhor post da semana 29/11–05/12)
-- [ ] NOVA: "Plano de férias de quem quer 900+": 1 redação por semana, 1 repertório novo por semana (carrossel calendário jan–fev)
+- [x] "Plano de férias de quem quer 900+" (carrossel Canva DAHeRCBiEBg, 25/12)
 
 
 ### Ideias novas (13/12)
@@ -168,3 +168,40 @@ Aprendizado: história pessoal real do Arthur, postada pelo app, alcança 10× m
 | 17/12 19h | TikTok | Trend "montando a cesta" (padrão) | Montando o kit de quem quer 900+ no ENEM 2027 |
 | 18/12 12h | IG | Carrossel (Canva DAHdnanghK8) | Se as 5 competências tivessem um grupo: parte 2 |
 | 18/12 19h | IG (app) + TikTok | Reel estilo lente | Eu já fui um 560 |
+
+Nota 20/12: da semana 14–18/12 só saíram 3 posts (15/12: Tribunal ep.2 no IG e TikTok + carrossel "6 erros"). O resto (Corretor ep.1, Pessoa ep.1, recorte, grupo parte 2, Acha o erro, Kit, Eu já fui um 560) NÃO foi publicado: nada ficou agendado e os episódios só têm prévia com ruído (MP3 nunca chegaram). Por isso parte do material foi reaproveitado em 21–25/12 (inédito para o público).
+
+### Desempenho 14–20/12 (Metricool + Buffer, 20/12)
+| Data | Rede | Post | Números |
+|---|---|---|---|
+| 15/12 | TikTok | Tribunal ep.2 (proposta genérica) | 304 views, 17 curtidas, 0 coment., 3,6 s de retenção média |
+| 15/12 | IG | Tribunal ep.2 (Reel) | 152 views, 12 curtidas, 1 coment., 1 salvamento, alcance 82, 6,3 s de retenção, 76% pularam nos 3 primeiros s |
+| 15/12 | IG | Carrossel "6 erros pequenos" | 242 views, 15 curtidas, 1 coment., alcance 63 |
+
+Aprendizado: episódio com voz segue segurando mais (3,6 s no TikTok contra 2–2,5 s dos Reels de texto; 6,3 s no IG), mas 76% de skip no IG = o 1º segundo precisa de gancho escrito na tela já no frame 0. Semana com 3 posts = alcance baixo: constância importa. Nesta semana: gancho na tela desde o frame 0 em todos os vídeos novos, formato chat (o "grupo de WhatsApp" foi o melhor post de dezembro) e história pessoal.
+
+### Semana 21–25/12 (AGENDADA no Metricool em 20/12, autoPublish)
+| Data | Rede | Formato | Gancho | Som/estilo |
+|---|---|---|---|---|
+| 21/12 12h | IG | Carrossel Canva DAHdnSB6NyE | Pare de escrever sobre o assunto. Escreva sobre o recorte | Anton + DM Sans |
+| 21/12 19h | IG + TikTok | Reel (lente) | Eu já fui um 560 | trap 96 |
+| 22/12 19h | TikTok | Quiz (funk) | Acha o erro: conectivo certo, função errada | funk 130 |
+| 23/12 12h | IG | Carrossel (código, personagens) | Amigo secreto das competências (slide do recorte trocado por "GPS pra não sair do tema") | Anton + Inter |
+| 23/12 19h | IG + TikTok | Reel NOVO estilo `cronometro` | Você tem 30 segundos pra montar uma tese | tique-taque + pluck + sino |
+| 24/12 19h | TikTok | Reel (padrão natal) | O presente de Natal de quem quer 900+ | eletrônica 128 + sinos |
+| 25/12 12h | IG | Carrossel Canva DAHeRCBiEBg | Plano de férias de quem quer 900+ | Archivo Black + DM Sans |
+| 25/12 19h | IG + TikTok | Reel NOVO estilo `chat` | O grupo da família no Natal quando você fala que vai fazer ENEM 2027 | valsa de caixinha de música + pops |
+Fora: O Corretor Está Perdendo a Paciência ep.1 (voz não baixa do ElevenLabs no shell; aguardando MP3 cor1_1…cor1_6 do Arthur).
+Estilos novos em `roteiros/kit_2612.py` (Archivo Black + DM Sans + Anonymous Pro): `cronometro` e `chat`.
+
+### Ideias novas (20/12)
+- [ ] NOVA: "Resultado do ENEM saiu: e agora?" (quando o Inep divulgar as notas de 2026; só com data oficial confirmada) — história real do Arthur vendo o 560
+- [ ] NOVA: Série `chat` ep.2: "O grupo da sala na véspera do ENEM" (alguém manda "Desde os primórdios" de modelo)
+- [ ] NOVA: "Retrospectiva 2026 da sua redação" (formato Wrapped/retrospectiva: erro mais repetido, conectivo favorito, repertório coringa)
+- [ ] NOVA: "Metas de 2027 que dão certo × que não dão" (carrossel de Ano-Novo, 31/12–02/01)
+- [ ] NOVA: Cronômetro ep.2: "10 segundos pra achar o repertório que liga no argumento" (mesmo estilo `cronometro`, outro desafio)
+- [ ] NOVA: "Corretor reage à tese dos seguidores" (usar as teses deixadas nos comentários do Reel de 23/12, sem expor nome)
+- [ ] NOVA: Carrossel "Simpatias de Ano-Novo pra redação" (pular 7 ondas = revisar 7 itens do checklist) — humor de virada
+- [ ] NOVA: "Tema de treino de janeiro": 1 tema de treino por semana em Stories com caixinha de tese
+- [ ] NOVA: "POV: você relendo sua redação de 560 um ano depois" (nostalgia, foto do texto real borrada + comentário do Arthur de hoje)
+- [ ] NOVA: Episódio "O Tribunal da Redação ep.3: réu 'Desde os primórdios'" (reincidente; precisa de voz real)
