@@ -61,8 +61,8 @@ Fonte dos fatos: vpzredacoes.com.br e o ebook "Do 560 ao 940". Nunca inventar no
 
 
 ### Ideias novas (13/12)
-- [ ] NOVA: Trend "In this town everybody goes out partying except me" → "Nessa cidade todo mundo tá de férias, menos quem quer 900+" (narrado, sem dança, trilha própria)
-- [ ] NOVA: Trend "Nostalgic POV" → "POV: você relendo sua redação de 560 um ano depois" (história real, piano próprio)
+- [x] Trend "In this town everybody..." → "Nessa cidade todo mundo tá de férias, menos quem quer 900+" (Reel/TikTok 28/12, estilo `cidade`)
+- [x] Nostalgia 560 → 940 virou "Mesma pessoa. Um ano de diferença" (Reel/TikTok 30/12, trend "baby faces", estilo `um-ano`, piano próprio)
 - [ ] NOVA: Vídeo do Arthur falando pra câmera (o documentário pessoal foi o maior alcance da conta: 2.209 views, 76 comentários, 22 s de retenção) — série "Bastidores do 940"
 - [ ] NOVA: O Corretor Está Perdendo a Paciência ep.2: o 5º "Desde os primórdios" do dia (usar barra de paciência de novo)
 - [ ] NOVA: Se a Redação Fosse uma Pessoa ep.2: a redação com ciúme do rascunho ("ele passa mais tempo com você")
@@ -195,13 +195,55 @@ Fora: O Corretor Está Perdendo a Paciência ep.1 (voz não baixa do ElevenLabs 
 Estilos novos em `roteiros/kit_2612.py` (Archivo Black + DM Sans + Anonymous Pro): `cronometro` e `chat`.
 
 ### Ideias novas (20/12)
-- [ ] NOVA: "Resultado do ENEM saiu: e agora?" (quando o Inep divulgar as notas de 2026; só com data oficial confirmada) — história real do Arthur vendo o 560
+- [~] Pré-resultado feito: carrossel "A nota do ENEM 2026 sai em 18/01: faz isso antes" (30/12). O "saiu: e agora?" fica pra 18–19/01 (data anunciada pelo MEC, CNN Brasil)
 - [ ] NOVA: Série `chat` ep.2: "O grupo da sala na véspera do ENEM" (alguém manda "Desde os primórdios" de modelo)
-- [ ] NOVA: "Retrospectiva 2026 da sua redação" (formato Wrapped/retrospectiva: erro mais repetido, conectivo favorito, repertório coringa)
-- [ ] NOVA: "Metas de 2027 que dão certo × que não dão" (carrossel de Ano-Novo, 31/12–02/01)
+- [x] "Retrospectiva 2026 da sua redação" (carrossel Canva DAHe7Ms_Wv8, 28/12)
+- [x] Ano-Novo virou "As resoluções de 2027 das 5 competências" (carrossel com personagens, 01/01)
 - [ ] NOVA: Cronômetro ep.2: "10 segundos pra achar o repertório que liga no argumento" (mesmo estilo `cronometro`, outro desafio)
 - [ ] NOVA: "Corretor reage à tese dos seguidores" (usar as teses deixadas nos comentários do Reel de 23/12, sem expor nome)
 - [ ] NOVA: Carrossel "Simpatias de Ano-Novo pra redação" (pular 7 ondas = revisar 7 itens do checklist) — humor de virada
 - [ ] NOVA: "Tema de treino de janeiro": 1 tema de treino por semana em Stories com caixinha de tese
 - [ ] NOVA: "POV: você relendo sua redação de 560 um ano depois" (nostalgia, foto do texto real borrada + comentário do Arthur de hoje)
 - [ ] NOVA: Episódio "O Tribunal da Redação ep.3: réu 'Desde os primórdios'" (reincidente; precisa de voz real)
+
+### Desempenho 21–27/12 (Metricool, 27/12)
+| Data | Rede | Post | Números |
+|---|---|---|---|
+| 21/12 | IG | Carrossel recorte | 251 views, alcance 77, 17 curtidas, 2 coment. |
+| 21/12 | IG | Reel "Eu já fui um 560" | 123 views, alcance 55, 8 curtidas, 8,9 s de retenção, 78% pulam em 3 s |
+| 21/12 | TikTok | Eu já fui um 560 | 168 views, 6 curtidas, 1 compart. |
+| 22/12 | TikTok | Acha o erro (funk) | 160 views, 6 curtidas |
+| 23/12 | IG | Carrossel Amigo secreto (código, personagens) | 817 views, alcance 377, 16 curtidas, 3 salvamentos: MELHOR da semana |
+| 23/12 | IG | Reel cronômetro (tese em 30 s) | 144 views, alcance 67, 6,5 s, 74% pulam |
+| 23/12 | TikTok | Tese em 30 s | 194 views, 6 curtidas |
+| 25/12 | IG | Carrossel plano de férias (Canva) | 216 views, alcance 57, 10 curtidas |
+| 25/12 | IG | Reel chat "grupo da família" | 252 views, alcance 139, 12 curtidas, 2 coment., 8,5 s: melhor Reel |
+| 24–25/12 | TikTok | Presente de Natal / grupo da família | publicados, sem métricas ainda |
+
+Aprendizado: personagens (amigo secreto, 3,3× o alcance médio dos carrosséis) e formato chat seguem ganhando. Skip de 74–78% nos 3 primeiros s em todos os Reels do IG: o gancho precisa ser ainda mais visual no frame 0 (pessoa/personagem + frase curta), não só texto. TikTok estável em 160–195 views: sem voz não decola.
+
+### Semana 28/12–01/01 (AGENDADA no Metricool em 27/12, autoPublish)
+| Data | Rede | Formato | Gancho | Fontes / som |
+|---|---|---|---|---|
+| 28/12 12h | IG | Carrossel Canva DAHe7Ms_Wv8 | Retrospectiva 2026: sua redação em 2026 | Bricolage Grotesque + DM Sans |
+| 28/12 19h | IG + TikTok | Reel NOVO estilo `cidade` (trend "everybody... except me") | Nessa cidade todo mundo tá de férias... menos quem quer 900+ | Montserrat Black + Fira Sans / city pop 104 bpm, piano FM, baixo slap |
+| 29/12 19h | TikTok | Vídeo NOVO estilo `detector` | Sua introdução tá só copiando o tema? | Roboto Condensed + Source Sans 3 / synthwave 100 bpm, sonar |
+| 30/12 12h | IG | Carrossel Canva DAHe7OLd-4U | A nota do ENEM 2026 sai em 18/01: faz isso antes de abrir | Rubik + Work Sans |
+| 30/12 19h | IG + TikTok | Reel NOVO estilo `um-ano` (trend "baby faces") | Mesma pessoa. Um ano de diferença (560 → 940) | Crimson Text + Gelasio Italic / piano solo 72 bpm |
+| 01/01 12h | IG | Carrossel código (personagens) | As resoluções de 2027 das 5 competências | Bitter Black + Fira Sans |
+| 01/01 19h | IG + TikTok | Reel NOVO estilo `swipe` | Mito ou verdade: o que deixar em 2026 | Bitter Black + Open Sans / marimba 116 bpm |
+Fora: O Corretor Está Perdendo a Paciência ep.1 (voz). elevenlabsusercontent.com, api.elevenlabs.io e storage.googleapis.com continuam bloqueados (403) no shell; vpzredacoes.com.br também. Pedido de novo ao Arthur: MP3 cor1_1…cor1_6 do flow B0QTYT5FjBQUkDJeM4TR.
+Motor novo: `roteiros/kit_2812.py` (fontes variáveis + cartão final com fontes por vídeo + zoom de câmera). Carrossel: `feed/resolucoes_2027.py` (reaproveita personagens de `amigo_secreto.py` com chapéu de festa).
+Bug pego na revisão: o contador 560→940 do Reel `um-ano` chegou a mostrar "5910" (fórmula); corrigido e conferido que só passa por 560…940. Sempre checar números animados frame a frame.
+
+### Ideias novas (27/12)
+- [ ] NOVA: "A nota saiu: reagindo à minha de 560" (18–19/01, formato reação com print borrado + Arthur comentando; só depois da divulgação oficial)
+- [ ] NOVA: Série `chat` ep.2: "O grupo da sala quando sai a nota do ENEM" (sem nomes reais, prints fictícios marcados como ficção)
+- [ ] NOVA: Carrossel com personagens: "As 5 competências no primeiro dia de aula" (fevereiro, volta às aulas)
+- [ ] NOVA: Detector ep.2: "Sua conclusão tá completa?" (scanner checa tese + repertório retomados + 5 elementos da proposta)
+- [ ] NOVA: `swipe` ep.2: "Mito ou verdade: repertório" (filme vale? música vale? citação decorada vale?)
+- [ ] NOVA: "Corrigi a introdução que vocês mandaram" (responder os comentários "DETECTOR" do TikTok de 29/12, sem expor quem mandou)
+- [ ] NOVA: Carrossel "Calendário de redação de janeiro" (1 tema de treino por semana + o que treinar em cada uma; temas de treino, nunca dizer que é tema oficial)
+- [ ] NOVA: Reel "Escrevi a mesma frase em nível 560 e nível 940" (frases de treino, não trechos inventados das redações reais)
+- [ ] NOVA: Trend "Losing our baby faces" ep.2 com os comentários: "manda sua nota de 2025, eu mostro o caminho pra 2026" (só com nota real de quem comentar)
+- [ ] NOVA: Gancho visual no frame 0 com personagem falando (balão) em vez de só texto, pra testar contra o skip de 75% no IG
